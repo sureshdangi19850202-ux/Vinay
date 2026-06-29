@@ -1,0 +1,6 @@
+{
+  "name": "Statement Generator",
+  "description": "Generate high-fidelity simulated bank statement PDFs using custom templates, balances, and transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
